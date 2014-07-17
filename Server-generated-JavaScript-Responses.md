@@ -11,13 +11,13 @@ Larasset package is **only** compatible with **PHP >= 5.4** and **Laravel >= 4.1
   1. So just make a new app 
 
     ```sh
-    composer create-project laravel/laravel your-project-name --prefer-dist
+    composer create-project laravel/laravel laravel_larasset_app --prefer-dist
     ```
 
     1. Go inside your new app path
 
         ```sh
-        cd your-project-name
+        cd laravel_larasset_app
         ```
 
   2. Then install Larasset package
