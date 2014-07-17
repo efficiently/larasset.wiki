@@ -331,8 +331,7 @@ Larasset package is **only** compatible with **PHP >= 5.4** and **Laravel >= 4.1
 			Then open this URL in your Web browser:
 			[http://localhost:8000/messages](http://localhost:8000/messages)
 			
-Credits
--------
+### Credits
 
 The Ruby on Rails framework
 
