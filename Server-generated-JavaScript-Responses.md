@@ -1,6 +1,6 @@
 ## with Laravel and Larasset
 
-### TL;TR
+### TL;DR
 
 You can get a demo application [HERE](https://github.com/efficiently/laravel_larasset_app).
 
