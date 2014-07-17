@@ -1,7 +1,29 @@
-### with Laravel and Larasset
+## with Laravel and Larasset
 
-Installation
-------------
+### Prerequisites
+
+You must [install Node.js](http://nodejs.org) on your computer (development environment).
+
+Larasset package is **only** compatible with **PHP >= 5.4** and **Laravel >= 4.1** framework.
+
+### Installation
+
+  1. So just make a new app 
+
+    ```sh
+    composer create-project laravel/laravel your-project-name --prefer-dist
+    ```
+
+    1. Go inside your new app path
+
+        ```sh
+        cd your-project-name
+        ```
+
+  2. Then install Larasset package
+
+    Click [HERE](https://github.com/efficiently/larasset/blob/master/README.md#installation) to follow the installation instructions of this package.
+
   1. Configure your application database, for this tutorial we use SQLite
   
   So you need to enable `php_sqlite3` and `php_pdo_sqlite` extensions in your `php.ini` file.
