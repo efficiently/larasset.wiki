@@ -1,5 +1,9 @@
 ## with Laravel and Larasset
 
+### TLTR
+
+You can get a demo application [HERE](https://github.com/efficiently/laravel_larasset_app).
+
 ### Prerequisites
 
 You must [install Node.js](http://nodejs.org) on your computer (development environment).
