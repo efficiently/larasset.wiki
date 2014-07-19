@@ -317,7 +317,6 @@ Larasset package is **only** compatible with **PHP >= 5.4** and **Laravel >= 4.1
 			```html
 			// <script type="text/javascript"> {{-- Keep this line to have syntax highlight in IDE --}}
 
-			{{-- renders messages/_message.blade.php --}}
 			$('#messages').append({{ json_encode(render_view('messages/_message', ['message' => $message])) }});// Add the new message
 			$('#{{{ dom_id($message) }}}').fadeTo('slow', 0.2).fadeTo('fast', 1); // Add effects to highlight the new message
 			$('#create_message').trigger("reset"); // Clear form fields
@@ -345,4 +344,4 @@ The [Ruby on Rails](http://guides.rubyonrails.org) framework.
 
 [jQuery UJS](https://github.com/rails/jquery-ujs) repository.
 
-And this excellent article about [Server generated JavaScript Responses](http://signalvnoise.com/posts/3697-server-generated-javascript-responses)
+And this excellent article about [Server generated JavaScript Responses](http://signalvnoise.com/posts/3697-server-generated-javascript-responses).
