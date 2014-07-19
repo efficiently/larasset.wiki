@@ -850,4 +850,4 @@ Larasset.
 Credits
 -------
 
-The Rails Guide for [Asset Pipeline](http://guides.rubyonrails.org/working_with_javascript_in_rails.html).
+The Rails Guide [Asset Pipeline](http://guides.rubyonrails.org/working_with_javascript_in_rails.html).
