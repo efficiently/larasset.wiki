@@ -20,7 +20,9 @@ JavaScript and CSS assets. It also adds the ability to write these assets in
 other languages and pre-processors such as CoffeeScript, LESS and EJS.
 
 The asset pipeline is based on the [Node.js](http://nodejs.org) module Mincer and inspired by the [Ruby](https://www.ruby-lang.org) gem Sprockets
+
 [mincer](https://github.com/nodeca/mincer) module.
+
 [sprockets](https://github.com/sstephenson/sprockets) gem.
 
 
@@ -843,3 +845,9 @@ standard JavaScript library package. This package contains assets paths. By doin
 directory for this package may contain assets and the `app/assets`, `lib/assets` and
 `vendor/assets` directories of this package are added to the search paths of
 Larasset.
+
+
+Credits
+-------
+
+The Rails Guide for [Asset Pipeline](http://guides.rubyonrails.org/working_with_javascript_in_rails.html).
