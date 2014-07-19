@@ -6,7 +6,7 @@ You can get a demo application [HERE](https://github.com/efficiently/laravel_lar
 
 ### Prerequisites
 
-You must [install Node.js](http://nodejs.org) on your computer (development environment).
+You must [install Node.js](http://nodejs.org) on your computer (development environment only).
 
 Larasset package is **only** compatible with **PHP >= 5.4** and **Laravel >= 4.1** framework.
 
