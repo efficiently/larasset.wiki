@@ -334,10 +334,15 @@ Larasset package is **only** compatible with **PHP >= 5.4** and **Laravel >= 4.1
 			```
 			Then open this URL in your Web browser:
 			[http://localhost:8000/messages](http://localhost:8000/messages)
+
+### External docs
+
+[jQuery UJS](https://github.com/rails/jquery-ujs/wiki) Wiki docs.
 			
 ### Credits
 
-The Ruby on Rails framework
+The [Ruby on Rails](http://guides.rubyonrails.org) framework.
 
-And this excellent article:
-http://signalvnoise.com/posts/3697-server-generated-javascript-responses
+[jQuery UJS](https://github.com/rails/jquery-ujs) repository.
+
+And this excellent article about [Server generated JavaScript Responses](http://signalvnoise.com/posts/3697-server-generated-javascript-responses)
