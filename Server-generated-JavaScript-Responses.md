@@ -337,6 +337,8 @@ Larasset package is **only** compatible with **PHP >= 5.4** and **Laravel >= 4.1
 ### External docs
 
 [jQuery UJS](https://github.com/rails/jquery-ujs/wiki) Wiki docs.
+
+_TODO: Port this [Rails guide](http://guides.rubyonrails.org/working_with_javascript_in_rails.html) for Laravel and Larasset._
 			
 ### Credits
 
