@@ -1,6 +1,3 @@
-Working with JavaScript and Larasset
-====================================
-
 Larasset is a library for Laravel 4+ which manage assets in an easy way.
 
 This guide covers the built-in Ajax/JavaScript functionality of Larasset (and
@@ -13,7 +10,6 @@ After reading this guide, you will know:
 * Unobtrusive JavaScript.
 * How Larasset' built-in helpers assist you.
 * How to handle Ajax on the server side.
-</del>* The Turbo package.</del>
 
 -------------------------------------------------------------------------------
 
@@ -405,6 +401,7 @@ Other Resources
 
 Here are some helpful links to help you learn even more:
 
+* The [Asset Pipeline](https://github.com/efficiently/larasset/wiki/Asset-pipeline) Guide.
 * [Server generated JavaScript Responses](https://github.com/efficiently/larasset/wiki/Server-generated-JavaScript-Responses) with Laravel and Larasset.
 * [jquery-ujs wiki](https://github.com/rails/jquery-ujs/wiki)
 * [jquery-ujs list of external articles](https://github.com/rails/jquery-ujs/wiki/External-articles)
