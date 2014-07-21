@@ -334,6 +334,11 @@ Larasset package is **only** compatible with **PHP >= 5.4** and **Laravel >= 4.1
 			Then open this URL in your Web browser:
 			[http://localhost:8000/messages](http://localhost:8000/messages)
 
+### Other Resources
+
+* The [Asset Pipeline](https://github.com/efficiently/larasset/wiki/Asset-pipeline) Guide.
+* [Working with JavaScript and Larasset](https://github.com/efficiently/larasset/wiki/Working-with-JavaScript-and-Larasset).
+
 ### External docs
 
 [jQuery UJS](https://github.com/rails/jquery-ujs/wiki) Wiki docs.
