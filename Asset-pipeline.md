@@ -846,6 +846,11 @@ directory for this package may contain assets and the `app/assets`, `lib/assets`
 `vendor/assets` directories of this package are added to the search paths of
 Larasset.
 
+Other Resources
+---------------
+
+* [Working with JavaScript and Larasset](https://github.com/efficiently/larasset/wiki/Working-with-JavaScript-and-Larasset).
+* [Server generated JavaScript Responses](https://github.com/efficiently/larasset/wiki/Server-generated-JavaScript-Responses) with Laravel and Larasset.
 
 Credits
 -------
