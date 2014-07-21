@@ -163,7 +163,7 @@ So just imagine this file is named `laravel.js` and you'll feel better ;)
 
 ### form_for
 
-[`form_for()`](https://github.com/efficiently/jquery-laravel/blob/eaa3550471afe558d6e20c3be2b49e9b12cebb3d/src/Efficiently/JqueryLaravel/helpers.php#L50)
+[`form_for()`](https://github.com/efficiently/jquery-laravel/blob/1b4b6c4f93990bc033de06a9ecc1c60f2d0d06d6/src/Efficiently/JqueryLaravel/helpers.php#L50)
 is a helper that assists with writing forms. `form_for` takes a `'data-remote'`
 option and it's based on [`Form::model()`](http://laravel.com/api/4.2/Illuminate/Html/FormBuilder.html#method_model) method. It works like this:
 
@@ -302,7 +302,7 @@ class UsersController extends \BaseController
 		
 		return $this->render('users.index', compact('users', 'user'));
 	}
-  // ...
+	// ...
 }
 ```
 
@@ -344,8 +344,8 @@ this:
 
 ```php
 <?php
+// app/controllers/UsersController.php
 
-	// app/controllers/UsersController.php
 	// ......
 	public function store()
 	{
@@ -397,6 +397,7 @@ code that will be sent and executed on the client side.
 ```html
 // <script type="text/javascript"> {{-- Keep this line to have syntax highlight in IDE --}}
 $({{ json_encode(render_view('users/_user', ['user' => $user])) }}).appendTo("#users");
+// </script>{{-- Keep this line to have syntax highlight in IDE --}}
 ```
 
 Other Resources
