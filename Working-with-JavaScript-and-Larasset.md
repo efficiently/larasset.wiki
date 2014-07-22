@@ -14,7 +14,7 @@ After reading this guide, you will know:
 -------------------------------------------------------------------------------
 
 An Introduction to Ajax
-------------------------
+-----------------------
 
 In order to understand Ajax, you must first understand what a web browser does
 normally.
@@ -148,14 +148,10 @@ and Larasset has got your back in those cases.
 Because of Unobtrusive JavaScript, the Larasset "Ajax helpers" are actually in two
 parts: the JavaScript half and the PHP half.
 
-[rails.js](https://github.com/rails/jquery-ujs/blob/master/src/rails.js)
+[jquery_ujs.js](https://github.com/efficiently/jquery-laravel/blob/master/vendor/assets/javascripts/jquery_ujs.js)
 provides the JavaScript half, and the regular PHP view helpers add appropriate
-tags to your DOM. The JavaScript in rails.js then listens for these
+tags to your DOM. The JavaScript in `jquery_ujs.js` then listens for these
 attributes, and attaches appropriate handlers.
-
-NOTE: [jquery-laravel](https://github.com/efficiently/jquery-laravel) package use the `rails.js` file even if we use the Laravel PHP framework.
-So just imagine this file is named `laravel.js` and you'll feel better ;)
-
 
 ### form_for
 
