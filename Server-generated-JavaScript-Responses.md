@@ -338,6 +338,7 @@ Larasset package is **only** compatible with **PHP >= 5.4** and **Laravel >= 4.1
 
 * The [Asset Pipeline](https://github.com/efficiently/larasset/wiki/Asset-pipeline) Guide.
 * [Working with JavaScript and Larasset](https://github.com/efficiently/larasset/wiki/Working-with-JavaScript-and-Larasset).
+* [Railscats: jQuery & Ajax (revised)](https://github.com/railscasts/136-jquery-ajax-revised/tree/master/checklist-after)
 
 ### External docs
 
