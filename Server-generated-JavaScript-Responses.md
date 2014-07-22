@@ -338,7 +338,6 @@ Larasset package is **only** compatible with **PHP >= 5.4** and **Laravel >= 4.1
 
 * The [Asset Pipeline](https://github.com/efficiently/larasset/wiki/Asset-pipeline) Guide.
 * [Working with JavaScript and Larasset](https://github.com/efficiently/larasset/wiki/Working-with-JavaScript-and-Larasset).
-* [Railscasts: jQuery & Ajax (revised)](https://github.com/railscasts/136-jquery-ajax-revised/tree/master/checklist-after)
 
 ### External docs
 
@@ -348,4 +347,5 @@ Larasset package is **only** compatible with **PHP >= 5.4** and **Laravel >= 4.1
 
 * The [Ruby on Rails](http://guides.rubyonrails.org) framework.
 * [jQuery Rails](https://github.com/rails/jquery-rails) and [jQuery UJS](https://github.com/rails/jquery-ujs) repositories.
-* And this excellent article about [Server generated JavaScript Responses](http://signalvnoise.com/posts/3697-server-generated-javascript-responses).
+* This excellent article about [Server generated JavaScript Responses](http://signalvnoise.com/posts/3697-server-generated-javascript-responses).
+* [Railscasts: jQuery & Ajax (revised)](https://github.com/railscasts/136-jquery-ajax-revised/tree/master/checklist-after)
