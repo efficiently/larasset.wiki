@@ -269,28 +269,26 @@ Larasset package is **only** compatible with **PHP >= 5.4** and **Laravel >= 4.1
 				{
 					$message = \App::make('Message');
 					$message->fill(\Input::except('_method', '_token'));
-			
+
 					if ($message->save()) {
 						$format = \Request::format();
-			
+
 						switch ($format) {
-							case 'html':
-								// No js fallback
-								$render = \Redirect::route('messages.show', $message->id);
-								break;
-							case 'js':
-								// Just renders messages/store_js.blade.php
-								$render = $this->render(['js' => 'messages.store'], ['message' => $message]);
-								break;
-							default:
-								$render = \Redirect::route('home')->with('message', "Error: Unknown request");
-								break;
+										case 'js':
+											// Just renders messages/store_js.blade.php
+											$render = $this->render(['js' => 'messages.store'], ['message' => $message]);
+											break;
+										case 'html':
+										default:
+											// No js fallback
+											$render = \Redirect::route('messages.show', $message->id);
+											break;
 						}
-			
+
 						return $render;
 					}
-			
-					return \Redirect::route('home')->with('message', "Error: Unable to save the message");
+
+					return \Redirect::route('home')->with('message', "Error: Unable to save this message");
 				}
 			
 			
