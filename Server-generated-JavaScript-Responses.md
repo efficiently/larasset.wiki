@@ -193,7 +193,7 @@ Larasset package is **only** compatible with **PHP >= 5.4** and **Laravel >= 4.1
 			
 			    <h2>Add a message</h2>
 			    <?php $message = App::make('Message'); ?>
-			    @include('messages/_form')
+			    @include('messages._form')
 			@stop
 			```
 
@@ -202,7 +202,7 @@ Larasset package is **only** compatible with **PHP >= 5.4** and **Laravel >= 4.1
 			Form submitting via Ajax, with the help of the `data-remote` HTML attribute.
 
 			```html
-			{{ form_for($message, ['route' => 'messages.store', 'data-remote' => true]) }}   
+			{{ form_for($message, ['data-remote' => true]) }}   
 				<div class="field">
 					{{ Form::label('title') }}
 					{{ Form::text('title') }}
@@ -315,7 +315,7 @@ Larasset package is **only** compatible with **PHP >= 5.4** and **Laravel >= 4.1
 			```html
 			// <script type="text/javascript"> {{-- Keep this line to have syntax highlight in IDE --}}
 
-			$('#messages').append({{ json_encode(render_view('messages/_message', ['message' => $message])) }});// Add the new message
+			$('#messages').append({{ json_encode(render_view('messages._message', ['message' => $message])) }});// Add the new message
 			$('#{{{ dom_id($message) }}}').fadeTo('slow', 0.2).fadeTo('fast', 1); // Add effects to highlight the new message
 			$('#create_message').trigger("reset"); // Clear form fields
 
