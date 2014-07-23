@@ -274,15 +274,15 @@ Larasset package is **only** compatible with **PHP >= 5.4** and **Laravel >= 4.1
 						$format = \Request::format();
 
 						switch ($format) {
-										case 'js':
-											// Just renders messages/store_js.blade.php
-											$render = $this->render(['js' => 'messages.store'], ['message' => $message]);
-											break;
-										case 'html':
-										default:
-											// No js fallback
-											$render = \Redirect::route('messages.show', $message->id);
-											break;
+							case 'js':
+								// Just renders messages/store_js.blade.php
+								$render = $this->render(['js' => 'messages.store'], ['message' => $message]);
+								break;
+							case 'html':
+							default:
+								// No js fallback
+								$render = \Redirect::route('messages.show', $message->id);
+								break;
 						}
 
 						return $render;
