@@ -848,7 +848,7 @@ Other Resources
 * [Working with JavaScript and Larasset](https://github.com/efficiently/larasset/wiki/Working-with-JavaScript-and-Larasset).
 * [Server generated JavaScript Responses](https://github.com/efficiently/larasset/wiki/Server-generated-JavaScript-Responses) with Laravel and Larasset.
 * [An Introduction to Source Maps](http://blog.teamtreehouse.com/introduction-source-maps) for Google Chrome and Mozilla Firefox
-  * Source mapping even for Apple [Safari 6.1+](https://developer.apple.com/library/safari/documentation/AppleApplications/Conceptual/Safari_Developer_Guide/ResourcesandtheDOM/ResourcesandtheDOM.html#//apple_ref/doc/uid/TP40007874-CH3-SW4)
+  * Source mapping for Apple [Safari 6.1+](https://developer.apple.com/library/safari/documentation/AppleApplications/Conceptual/Safari_Developer_Guide/ResourcesandtheDOM/ResourcesandtheDOM.html#//apple_ref/doc/uid/TP40007874-CH3-SW4)
   * Source mapping even for Microsoft [Internet Explorer 11](http://msdn.microsoft.com/en-US/library/ie/dn255007%28v=vs.85%29#source_maps)
 
 Credits
