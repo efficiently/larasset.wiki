@@ -507,7 +507,7 @@ wouldn't understand EJS and therefore you would run into problems.
 In Development
 --------------
 
-If [Source Mapping](http://blog.teamtreehouse.com/introduction-source-maps) is enabled on your Web Browser<small>(Chrome, Firefox 23+, Safari 6.1+, IE 11+)<small>, assets can be accessed as separate files via your Web Browser's debugger/developer tools if they are
+If [Source Mapping](http://blog.teamtreehouse.com/introduction-source-maps) is enabled on your Web Browser<small>(Chrome 26+, Firefox 23+, Safari 6.1+, IE 11+)<small>, assets can be accessed as separate files via your Web Browser's debugger/developer tools if they are
 specified in the manifest file.
 
 This manifest `app/assets/javascripts/application.js`:
