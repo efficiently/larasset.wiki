@@ -507,9 +507,7 @@ wouldn't understand EJS and therefore you would run into problems.
 In Development
 --------------
 
-TODO: __Rewrite this section because Larasset uses [source maps](http://www.html5rocks.com/en/tutorials/developertools/sourcemaps/), so the `?body=1` stuff is useless.__
-
-In development mode, assets are served as separate files in the order they are
+If [Source Mapping](http://blog.teamtreehouse.com/introduction-source-maps) is enabled on your Web Browser<small>(Chrome, Firefox 23+, Safari 6.1+, IE 11+)<small>, assets can be accessed as separate files via your Web Browser's debugger/developer tools if they are
 specified in the manifest file.
 
 This manifest `app/assets/javascripts/application.js`:
@@ -520,15 +518,13 @@ This manifest `app/assets/javascripts/application.js`:
 //= require tickets
 ```
 
-<del>would generate this HTML:</del>
+<del>would allow you to access and debug this files:</del>
 
-```html
-<script src="/assets/core.js?body=1"></script>
-<script src="/assets/projects.js?body=1"></script>
-<script src="/assets/tickets.js?body=1"></script>
 ```
-
-<del>The `body` param is required by Larasset.</del>
+/app/assets/javascripts/core.js
+/app/assets/javascripts/projects.js
+/app/assets/javascripts/tickets.js
+```
 
 ### Turning Digests Off
 
@@ -545,7 +541,7 @@ When this option is true, digests will be generated for asset URLs.
 
 ### Turning Debugging Off
 
-TODO: __Rename this section to "Turning Source mapping Off" because Larasset uses source maps instead of a debug mode.__
+TODO: __Rename this section to "Turning Source mapping Off" ? Because Larasset uses source maps instead of a debug mode.__
 
 <del>You can turn off debug mode by updating `app/config/packages/efficiently/larasset/config.php` to
 include:</del>
