@@ -690,7 +690,7 @@ typical manifest file looks like:
     "assets": {
         "application.js": "application-723d1be6cc741a3aabb1cec24276d681.js",
         "application.css": "application-1c5752789588ac18d7e1a50b1f0fd4c2.css",
-        "favicon.ico": "favicona9c641bf2b81f0476e876f7c5e375969.ico",
+        "favicon.ico": "favicon-a9c641bf2b81f0476e876f7c5e375969.ico",
         "my_image.png": "my_image-231a680f23887d9dd70710ea5efd3c62.png"
     },
     "files": {
