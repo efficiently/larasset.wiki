@@ -518,7 +518,7 @@ This manifest `app/assets/javascripts/application.js`:
 //= require tickets
 ```
 
-<del>would allow you to access and debug this files:</del>
+would allow you to access and debug this files:
 
 ```
 /app/assets/javascripts/core.js
