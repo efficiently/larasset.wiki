@@ -19,18 +19,13 @@ The asset pipeline provides a framework to concatenate and minify or compress
 JavaScript and CSS assets. It also adds the ability to write these assets in
 other languages and pre-processors such as CoffeeScript, LESS and EJS.
 
-The asset pipeline is based on the [Node.js](http://nodejs.org) module Mincer and inspired by the [Ruby](https://www.ruby-lang.org) gem Sprockets
-
-[mincer](https://github.com/nodeca/mincer) module.
-
-[sprockets](https://github.com/sstephenson/sprockets) gem.
-
+The asset pipeline is based on the [Node.js](http://nodejs.org) module [Mincer](https://github.com/nodeca/mincer) and inspired by the [Ruby](https://www.ruby-lang.org) gem [Sprockets](https://github.com/sstephenson/sprockets)
 
 Larasset uses by default the `less`, `coffee-script`, `csswring` and `uglify-js`
 modules, which are used for asset compression:
 
 
-To set asset compression methods, set the appropriate configuration options
+TODO: To set asset compression methods, set the appropriate configuration options
 in `app/config/packages/efficiently/larasset/config.php` - `cssCompressor` for your CSS and
 `jsCompressor` for your JavaScript:
 
@@ -39,6 +34,7 @@ in `app/config/packages/efficiently/larasset/config.php` - `cssCompressor` for y
     'assets' => [
 		'cssCompressor' => 'csswring',
 		'jsCompressor' => 'uglify-js',
+                // ...
     ],
 ],
 ```
