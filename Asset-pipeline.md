@@ -125,8 +125,8 @@ Fingerprinting fixes these problems by avoiding query strings, and by ensuring
 that filenames are consistent based on their content.
 
 Fingerprinting is enabled by default for production and disabled for all other
-environments. You can enable or disable it in your configuration through the
-`config.assets.digest` option.
+environments. You can enable or disable it in your package configuration through the
+`larasset::digest` option.
 
 More reading:
 
