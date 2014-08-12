@@ -380,14 +380,14 @@ $('#logo').attr src: "<%= asset_path('logo.png') %>"
 
 ### Manifest Files and Directives
 
-TODO: __Add a `assetsCompress` config option to Larasset package.__
+TODO: __Add a `larasset::compress` config option to Larasset package.__
 
 Larasset uses manifest files to determine which assets to include and serve.
 These manifest files contain _directives_ - instructions that tell Larasset
 which files to require in order to build a single CSS or JavaScript file. With
 these directives, Larasset loads the files specified, processes them if
 necessary, concatenates them into one single file and then compresses them (if config option 
-`assetsCompress` is true). By serving one file rather
+`larasset::compress` is true). By serving one file rather
 than many, the load time of pages can be greatly reduced because the browser
 makes fewer requests. Compression also reduces file size, enabling the
 browser to download them faster.
@@ -474,7 +474,7 @@ might concatenate three CSS files together this way:
 
 ### Preprocessing
 
-TODO: __Laravel generators don't support asset files yet.__
+TODO: __Laravel generators don't generate asset files yet.__
 
 The file extensions used on an asset determine what preprocessing is applied.
 When a controller or a scaffold is generated with the default Larasset config, a
@@ -528,13 +528,13 @@ would allow you to access and debug this files:
 
 ### Turning Digests Off
 
-TODO: __Add a `assetsDigest` config option to Larasset package.__
+TODO: __Add a `larasset::digest` config option to Larasset package.__
 
 You can turn off digests by updating `app/config/packages/efficiently/larasset/config.php` to
 include:
 
 ```php
-$assetsDigest = false;
+Config::set('larasset::digest', false);
 ```
 
 When this option is true, digests will be generated for asset URLs.
@@ -605,13 +605,13 @@ generates something like this:
 rel="stylesheet" />
 ```
 
-TODO: __The `assetsDigest` config option doesn't exist yet.__
+TODO: __The `larasset::digest` config option doesn't exist yet.__
 
-The fingerprinting behavior is controlled by the `assetsDigest`
+The fingerprinting behavior is controlled by the `larasset::digest`
 Larasset config option (which defaults to `true` for production and `false` for
 everything else).
 
-NOTE: Under normal circumstances the default `assetsDigest` option
+NOTE: Under normal circumstances the default `larasset::digest` option
 should not be changed. If there are no digests in the filenames, and far-future
 headers are set, remote clients will never know to refetch the files when their
 content changes.
