@@ -530,8 +530,9 @@ would allow you to access and debug this files:
 
 TODO: __Add a `larasset::digest` config option to Larasset package.__
 
-You can turn off digests by updating `app/config/packages/efficiently/larasset/config.php` to
-include:
+You can turn off digests by updating the `digest` option of `app/config/packages/efficiently/larasset/config.php` file.
+
+The `larasset::digest` config option can also be changed on the fly:
 
 ```php
 Config::set('larasset::digest', false);
