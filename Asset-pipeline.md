@@ -808,14 +808,18 @@ that it plays nicely with the pipeline. You may find quirks related to your
 specific set up, you may not. The defaults NGINX uses, for example, should give
 you no problems when used as an HTTP cache.
 
-TODO: __Add a `assetHost` config option in Larasset.__
-
 If you want to serve only some assets from your CDN, you can use custom
 `host` option of `asset_url` helper, which overwrites value set in
-`assetHost` config option.
+`host` config option of your `app/config/packages/efficiently/larasset/config.php` file.
 
 ```php
 asset_url('image.png', ['host' => 'http://cdn.example.com']);
+```
+
+NOTE: The `larasset:host` option can also be changed on the fly:
+
+```php
+Config::set('larasset::host', "http://cdn.example.com");
 ```
 
 Customizing the Pipeline
