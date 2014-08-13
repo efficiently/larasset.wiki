@@ -2,7 +2,7 @@
 
 ### TL;DR
 
-You can get a demo application [HERE](https://github.com/efficiently/laravel_larasset_app).
+You can get the demo application [HERE](https://github.com/efficiently/laravel_larasset_app).
 
 ### Prerequisites
 
