@@ -186,7 +186,7 @@ precompiling works.
 ### Asset Organization
 
 Pipeline assets can be placed inside an application in one of three locations:
-`app/assets`, `lib/assets` or `vendor/assets`.
+`app/assets`, `lib/assets` or `provider/assets`.
 
 * `app/assets` is for assets that are owned by the application, such as custom
 images, JavaScript files or stylesheets.
@@ -194,7 +194,7 @@ images, JavaScript files or stylesheets.
 * `lib/assets` is for your own libraries' code that doesn't really fit into the
 scope of the application or those libraries which are shared across applications.
 
-* `vendor/assets` is for assets that are owned by outside entities, such as
+* `provider/assets` is for assets that are owned by outside entities, such as
 code for JavaScript plugins and CSS frameworks.
 
 
@@ -212,8 +212,8 @@ For example, these files:
 ```
 app/assets/javascripts/home.js
 lib/assets/javascripts/moovinator.js
-vendor/assets/javascripts/slider.js
-vendor/assets/somepackage/phonebox.js
+provider/assets/javascripts/slider.js
+provider/assets/somepackage/phonebox.js
 ```
 
 would be referenced in a manifest like this:
@@ -249,7 +249,7 @@ Config::set('larasset::paths', array_merge(Config::get('larasset::paths'), [base
 
 Paths are traversed in the order they occur in the search path. By default,
 this means the files in `app/assets` take precedence, and will mask
-corresponding paths in `lib` and `vendor`.
+corresponding paths in `lib` and `provider`.
 
 It is important to note that files you want to reference outside a manifest must
 be added to the precompile array or they will not be available in the production
@@ -840,7 +840,7 @@ Assets can also come from external sources in the form of Laravel packages.
 A good example of this is the `jquery-laravel` package which comes with Larasset as the
 standard JavaScript library package. This `jquery-laravel` package [informs](https://github.com/efficiently/jquery-laravel/blob/a065fb45e030160ff8e3ff79349978d338e23e70/src/Efficiently/JqueryLaravel/JqueryLaravelServiceProvider.php#L26) Larasset that its
 directory may contain assets and the `app/assets`, `lib/assets` and
-`vendor/assets` directories of this package are added to the search paths of
+`provider/assets` directories of this package are added to the search paths of
 Larasset.
 
 Other Resources
