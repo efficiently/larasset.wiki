@@ -838,7 +838,7 @@ Adding Assets to Your Packages
 Assets can also come from external sources in the form of Laravel packages.
 
 A good example of this is the `jquery-laravel` package which comes with Larasset as the
-standard JavaScript library package. This `jquery-laravel` package [informs](https://github.com/efficiently/jquery-laravel/blob/a065fb45e030160ff8e3ff79349978d338e23e70/src/Efficiently/JqueryLaravel/JqueryLaravelServiceProvider.php#L26) Larasset that its
+standard JavaScript library package. This `jquery-laravel` package [informs](https://github.com/efficiently/jquery-laravel/blob/1.0.1/src/Efficiently/JqueryLaravel/JqueryLaravelServiceProvider.php#L27) Larasset that its
 directory may contain assets and the `app/assets`, `lib/assets` and
 `provider/assets` directories of this package are added to the search paths of
 Larasset.
