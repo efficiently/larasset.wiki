@@ -368,6 +368,7 @@ this:
 				case 'html':
 					$render = \Redirect::route('users.create')->with('message', 'Error: Unable to create the User.');
 					break;
+				case 'js':
 				case 'json':
 					$render = \Response::json($validator->messages(), 422/* status: Unprocessable Entity */);
 					break;
