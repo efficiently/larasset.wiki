@@ -401,6 +401,8 @@ Here are some helpful links to help you learn even more:
 * The [Asset Pipeline](https://github.com/efficiently/larasset/wiki/Asset-pipeline) Guide.
 * [Server generated JavaScript Responses](https://github.com/efficiently/larasset/wiki/Server-generated-JavaScript-Responses) with Laravel and Larasset.
 * [jquery-ujs wiki](https://github.com/rails/jquery-ujs/wiki)
+  * [Unobtrusive scripting support for jQuery](https://github.com/rails/jquery-ujs/wiki/Unobtrusive-scripting-support-for-jQuery)
+  * [Uploading file using jquery-ujs.js](https://github.com/rails/jquery-ujs/wiki/Uploading-file-using-rails.js)
 * [jquery-ujs list of external articles](https://github.com/rails/jquery-ujs/wiki/External-articles)
 * [Rails 3 Remote Links and Forms: A Definitive Guide](http://www.alfajango.com/blog/rails-3-remote-links-and-forms/)
 * [Railscasts: Unobtrusive JavaScript](http://railscasts.com/episodes/205-unobtrusive-javascript)
