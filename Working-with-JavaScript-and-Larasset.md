@@ -351,7 +351,7 @@ this:
 	
 			switch ($format) {
 				case 'html':
-					$render = \Redirect::route('users.show', $user->id)->with('message' => 'User was successfully created.');
+					$render = \Redirect::route('users.show', $user->id)->with('message', 'User was successfully created.');
 					break;
 				case 'js':
 					$render = $this->render(['js' => 'users.store'], ['user' => $user]);
@@ -366,7 +366,7 @@ this:
 		} else {
 			switch ($format) {
 				case 'html':
-					$render = \Redirect::route('users.create')->with('message' => 'Error: Unable to create the User.');
+					$render = \Redirect::route('users.create')->with('message', 'Error: Unable to create the User.');
 					break;
 				case 'json':
 					$render = \Response::json($validator->messages(), 422/* status: Unprocessable Entity */);
