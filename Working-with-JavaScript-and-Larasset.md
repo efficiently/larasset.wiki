@@ -370,7 +370,7 @@ this:
 					break;
 				case 'js':
 				case 'json':
-					$render = \Response::json($validator->messages(), 422/* status: Unprocessable Entity */);
+					$render = \Response::json(['error' => ['messages' => $validator->messages()]], 422/* status: Unprocessable Entity */);
 					break;
 				default:
 					$render = \Redirect::route('home')->with('message', "Error: Unknown request");
