@@ -355,11 +355,15 @@ The more generic form can also be used:
 
 * `asset_path("laravel.png")` becomes `/assets/laravel.png`
 
-NOTE: To use Sass or SCSS instead of LESS you need to run in a terminal:
+#### CSS and Sass (or SCSS)
+
+To use Sass or SCSS, you need to run in a terminal, inside your Laravel application root:
 
 ```bash
 npm install -g node-sass
 ```
+
+For the rest, it's the same as [LESS](#css-and-less) integration.
 
 #### JavaScript/CoffeeScript and EJS
 
