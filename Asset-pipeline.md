@@ -355,6 +355,15 @@ The more generic form can also be used:
 
 * `asset_path("laravel.png")` becomes `/assets/laravel.png`
 
+So you can do:
+
+```less
+#logo {
+  @logo-path: asset_path('logo.png');
+  background: url(@logo-path);
+}
+```
+
 #### CSS and Sass (or SCSS)
 
 To use Sass or SCSS, you need to run in a terminal, inside your Laravel application root:
@@ -363,7 +372,7 @@ To use Sass or SCSS, you need to run in a terminal, inside your Laravel applicat
 npm install -g node-sass
 ```
 
-For the rest, it's the same as [LESS](#css-and-less) integration.
+For the rest, it's the same as [CSS and EJS](#css-and-ejs) integration.
 
 #### JavaScript/CoffeeScript and EJS
 
