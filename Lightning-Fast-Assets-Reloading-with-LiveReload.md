@@ -54,13 +54,13 @@ gulp.task('livereload', /*['server'],*/ function() {
     server.changed(filePath);
   });
   
-  // Images files in assets
+  // Images files in assets paths
   gulp.watch('{{app,lib,provider},{vendor,workbench}/*/*/{app,lib,provider}}/assets/images/**/*.+(gif|ico|jpg|jpeg|png)', function(event) {
     var filePath = event.path.replace(/\\/g, '/').replace(new RegExp('^(.*)?' + assetPrefix + '/images(/(.+))$'), '$2');
     server.changed(larassetUrl + filePath);
   });
   
-  // JavaScript files in assets
+  // JavaScript files in assets paths
   gulp.watch('{{app,lib,provider},{vendor,workbench}/*/*/{app,lib,provider}}/assets/javascripts/**/*.+(js|coffee|ts|ejs)', function(event) {
     var filePath = event.path.replace(/\\/g, '/');
     var pattern = new RegExp('app/assets/(.+?)((\.js)?(\.(coffee|ts))?)(\.ejs)?$');
@@ -70,7 +70,7 @@ gulp.task('livereload', /*['server'],*/ function() {
     }
   });
 
-  // StyleSheets files in assets
+  // StyleSheets files in assets paths
   gulp.watch('{{app,lib,provider},{vendor,workbench}/*/*/{app,lib,provider}}/assets/stylesheets/**/*.+(css|less|sass|scss|styl|ejs)', function(event) {
     var filePath = event.path.replace(/\\/g, '/');
     var pattern = new RegExp('app/assets/(.+?)((\.css)?(\.(less|s[ac]ss|styl))?)(\.ejs)?$');
