@@ -17,7 +17,7 @@ What is the Asset Pipeline?
 
 The asset pipeline provides a framework to concatenate and minify or compress
 JavaScript and CSS assets. It also adds the ability to write these assets in
-other languages and pre-processors such as [CoffeeScript](http://coffeescript.org), [LESS](http://lesscss.org), [Sass](http://sass-lang.com) and [EJS](http://embeddedjs.com).
+other languages and pre-processors such as [CoffeeScript](http://coffeescript.org), [LESS](http://lesscss.org), [Sass](http://sass-lang.com)(SCSS) and [EJS](http://embeddedjs.com).
 
 The asset pipeline is based on the [Node.js](http://nodejs.org) module [Mincer](https://github.com/nodeca/mincer) and inspired by the [Ruby](https://www.ruby-lang.org) gem [Sprockets](https://github.com/sstephenson/sprockets)
 
