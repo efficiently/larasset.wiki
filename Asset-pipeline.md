@@ -357,7 +357,7 @@ The more generic form can also be used:
 
 So you can do:
 
-```less
+```css
 #logo {
   @logo-path: asset_path('logo.png');
   background: url(@logo-path);
