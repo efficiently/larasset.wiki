@@ -6,9 +6,9 @@ This guide covers the asset pipeline.
 After reading this guide, you will know:
 
 * [What the asset pipeline is and what it does.](#what-is-the-asset-pipeline)
-* How to properly organize your application assets.
+* [How to properly organize your application assets.](#asset-organization)
 * The benefits of the asset pipeline.
-* How to package assets with a Laravel package.
+* [How to package assets with a Laravel package.](#adding-assets-to-your-packages)
 
 --------------------------------------------------------------------------------
 
@@ -17,7 +17,7 @@ What is the Asset Pipeline?
 
 The asset pipeline provides a framework to concatenate and minify or compress
 JavaScript and CSS assets. It also adds the ability to write these assets in
-other languages and pre-processors such as CoffeeScript, LESS and EJS.
+other languages and pre-processors such as [CoffeeScript](http://coffeescript.org), [LESS](http://lesscss.org), [Sass](http://sass-lang.com) and [EJS](http://embeddedjs.com).
 
 The asset pipeline is based on the [Node.js](http://nodejs.org) module [Mincer](https://github.com/nodeca/mincer) and inspired by the [Ruby](https://www.ruby-lang.org) gem [Sprockets](https://github.com/sstephenson/sprockets)
 
@@ -354,6 +354,12 @@ JavaScript and stylesheet.
 The more generic form can also be used:
 
 * `asset_path("laravel.png")` becomes `/assets/laravel.png`
+
+NOTE: To use Sass or SCSS instead of LESS you need to run in a terminal:
+
+```bash
+npm install -g node-sass
+```
 
 #### JavaScript/CoffeeScript and EJS
 
