@@ -40,7 +40,7 @@ in `app/config/packages/efficiently/larasset/config.php` - `cssCompressor` for y
 ```
 
 NOTE: The `uglify-js` and `csswring` modules are used by default for JS and CSS compression if included
-in package.json.
+in `package.json`.
 
 
 ### Main Features
