@@ -5,7 +5,7 @@ This guide covers the asset pipeline.
 
 After reading this guide, you will know:
 
-* What the asset pipeline is and what it does.
+* [What the asset pipeline is and what it does.](#what-is-the-asset-pipeline)
 * How to properly organize your application assets.
 * The benefits of the asset pipeline.
 * How to package assets with a Laravel package.
