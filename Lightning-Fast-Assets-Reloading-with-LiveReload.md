@@ -8,10 +8,12 @@ Installation
 ------------
 
 1. Install [gulp](http://gulpjs.com/) and [gulp-livereload](https://github.com/vohof/gulp-livereload) Node.js modules:
+    1. Open a terminal inside the root of your Laravel application directory
+    2. Run the following command:
 
-    ```bash
-    npm install --save-dev gulp gulp-livereload
-    ```
+        ```bash
+        npm install --save-dev gulp gulp-livereload
+        ```
 2. In the root of your Laravel application directory, create a `gulpfile.js` file:
 
 ```javascript
@@ -83,7 +85,7 @@ gulp.task('livereload', /*['server'],*/ function() {
 Usage
 -----
 
-Run the following command to start gulp’s livereload monitor:
+In your terminal, run the following command to start gulp’s livereload monitor:
 
 ```bash
 gulp livereload
