@@ -35,7 +35,7 @@ var port = 3000;
 var assetPrefix = '/assets';
 var larassetUrl = host + (port ? ':' + port : '') + assetPrefix;
 
-gulp.task('livereload', /*['server'],*/ function() {
+gulp.task('livereload', function() {
   livereload.listen();//init
   var server = livereload();
   
