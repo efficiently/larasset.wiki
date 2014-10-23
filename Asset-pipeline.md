@@ -366,11 +366,14 @@ So you can do:
 
 #### CSS and Sass (or SCSS)
 
-To use Sass or SCSS, you need to run in a terminal, inside your Laravel application root:
+* Since [Larasset v0.9.5](https://github.com/efficiently/larasset/tree/0.9.5), Sass is installed by default :smile:
+* Before Larasset v0.9.5 :
 
-```bash
-npm install -g node-sass
-```
+    To use Sass or SCSS, you need to run in a terminal, inside your Laravel application root:
+
+    ```bash
+    npm install -g node-sass
+    ```
 
 For the rest, it's the same as [CSS and EJS](#css-and-ejs) integration.
 
