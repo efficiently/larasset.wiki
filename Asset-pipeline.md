@@ -650,7 +650,7 @@ information on compiling locally.
 The artisan command is:
 
 ```bash
-$ php artisan larasset:precompile --environment production
+$ php artisan larasset:precompile --assets-env production
 ```
 
 The default matcher for compiling files includes `application.js`,
