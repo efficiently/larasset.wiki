@@ -567,9 +567,9 @@ include this option:
     'sourceMaps' => false,
 ```
 
-When debug mode is off, Larasset concatenates and runs the necessary
+<del>When debug mode is off, Larasset concatenates and runs the necessary
 preprocessors on all files. With debug mode turned off the manifest above would
-generate instead:
+generate instead:</del>
 
 ```html
 <script src="/assets/application.js"></script>
@@ -590,10 +590,10 @@ responds with a new compiled file.
 {{ javascript_include_tag("application", ["debug" => true]) }}
 ```
 
-The `debug` option is redundant if debug mode is already on.
+<del>The `debug` option is redundant if debug mode is already on.</del>
 
-You can also enable compression in development mode as a sanity check, and
-disable it on-demand as required for debugging.
+<del>You can also enable compression in development mode as a sanity check, and
+disable it on-demand as required for debugging.</del>
 
 In Production
 -------------
