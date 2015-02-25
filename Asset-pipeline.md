@@ -558,15 +558,13 @@ Config::set('larasset::digest', false);
 
 When this option is true, digests will be generated for asset URLs.
 
-### Turning Debugging Off
+### Turning Source Mapping (Debugging) Off
 
-TODO: __Rename this section to "Turning Source mapping Off" ? Because Larasset uses source maps instead of a debug mode.__
-
-<del>You can turn off debug mode by updating `app/config/packages/efficiently/larasset/config.php` to
-include:</del>
+You can turn off source mapping by updating `app/config/packages/efficiently/larasset/config.php` to
+include this option:
 
 ```php
-$assetsDebug = false;
+    'sourceMaps' => false,
 ```
 
 When debug mode is off, Larasset concatenates and runs the necessary
