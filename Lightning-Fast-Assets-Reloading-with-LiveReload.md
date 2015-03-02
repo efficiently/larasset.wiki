@@ -36,12 +36,11 @@ var assetPrefix = '/assets';
 var larassetUrl = host + (port ? ':' + port : '') + assetPrefix;
 
 gulp.task('livereload', function() {
-  livereload.listen();//init
-  var server = livereload();
+  livereload({start: true});
   
   var livereloadPage = function () {
     // Reload the whole page
-    server.changed();
+    livereload.reload();
   };
 
   gulp.watch('app/views/**/*.blade.php', livereloadPage);
@@ -51,13 +50,13 @@ gulp.task('livereload', function() {
   // Static files
   gulp.watch('public/**/*.+(css|js|html|gif|ico|jpg|jpeg|png)', function(event) {
     var filePath = event.path.replace(/\\/g, '/').replace(new RegExp('^(.*/)?public(/(.+))$'), '$2');
-    server.changed(filePath);
+    livereload.changed(filePath);
   });
   
   // Images files in assets paths
   gulp.watch('{{app,lib,provider},{vendor,workbench}/*/*/{app,lib,provider}}/assets/images/**/*.+(gif|ico|jpg|jpeg|png)', function(event) {
     var filePath = event.path.replace(/\\/g, '/').replace(new RegExp('^(.*)?' + assetPrefix + '/images(/(.+))$'), '$2');
-    server.changed(larassetUrl + filePath);
+    livereload.changed(larassetUrl + filePath);
   });
   
   // JavaScript files in assets paths
@@ -66,7 +65,7 @@ gulp.task('livereload', function() {
     var pattern = new RegExp('app/assets/(.+?)((\.js)?(\.(coffee|ts))?)(\.ejs)?$');
     var m = filePath.match(pattern);
     if (m && m[1] && m[2]) {
-      server.changed(larassetUrl + '/application.js');
+      livereload.changed(larassetUrl + '/application.js');
     }
   });
 
@@ -76,7 +75,7 @@ gulp.task('livereload', function() {
     var pattern = new RegExp('app/assets/(.+?)((\.css)?(\.(less|s[ac]ss|styl))?)(\.ejs)?$');
     var m = filePath.match(pattern);
     if (m && m[1] && m[2]) {
-      server.changed(larassetUrl + '/application.css');
+      livereload.changed(larassetUrl + '/application.css');
     }
   });
 });
