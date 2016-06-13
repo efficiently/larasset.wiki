@@ -14,7 +14,7 @@ Installation
         ```bash
         npm install --save-dev gulp gulp-livereload
         ```
-2. In the root of your Laravel application directory, Append to the `gulpfile.js` file of your Laravel application this content:
+2. In the root of your Laravel 5.* application directory, Append to the `gulpfile.js` file this content:
 
 ```javascript
 //...
@@ -84,6 +84,8 @@ gulp.task('livereload', function() {
   });
 });
 ```
+
+For Laravel 4.2 support, read the [previous version of this page](https://github.com/efficiently/larasset/wiki/Lightning-Fast-Assets-Reloading-with-LiveReload/c0bbf67c004e32cdfd5151437c89ee6b047cce4c)
 
 Usage
 -----
