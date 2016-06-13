@@ -60,9 +60,9 @@ gulp.task('livereload', function() {
   });
   
   // JavaScript files in assets paths
-  gulp.watch('{{app,lib,provider},{vendor,workbench}/*/*/{app,lib,provider}}/assets/javascripts/**/*.+(js|coffee|ts|ejs)', function(event) {
+  gulp.watch('{{app,lib,provider},{vendor,workbench}/*/*/{app,lib,provider}}/assets/javascripts/**/*.+(js|coffee|es6|ts|ejs)', function(event) {
     var filePath = event.path.replace(/\\/g, '/');
-    var pattern = new RegExp('app/assets/(.+?)((\.js)?(\.(coffee|ts))?)(\.ejs)?$');
+    var pattern = new RegExp('app/assets/(.+?)((\.js)?(\.(coffee|es6|ts))?)(\.ejs)?$');
     var m = filePath.match(pattern);
     if (m && m[1] && m[2]) {
       livereload.changed(larassetUrl + '/application.js');
