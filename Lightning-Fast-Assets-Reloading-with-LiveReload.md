@@ -2,7 +2,7 @@ Imagine you are editing an CSS/LESS/Sass/JavaScript/Image/.. file in your Larave
 
 Prerequisites
 -------------
-Install [LiveReload extension](http://feedback.livereload.com/knowledgebase/articles/86242-how-do-i-install-and-use-the-browser-extensions) in your Web browser
+Install [LiveReload extension](http://livereload.com/extensions) in your Web browser
 
 Installation
 ------------
@@ -85,7 +85,7 @@ gulp.task('livereload', function() {
 });
 ```
 
-For Laravel 4.2 support, read the [previous version of this page](https://github.com/efficiently/larasset/wiki/Lightning-Fast-Assets-Reloading-with-LiveReload/c0bbf67c004e32cdfd5151437c89ee6b047cce4c)
+For Laravel 4.2 support, read the [previous version of this page](https://github.com/efficiently/larasset/wiki/Lightning-Fast-Assets-Reloading-with-LiveReload/c0bbf67c004e32cdfd5151437c89ee6b047cce4c).
 
 Usage
 -----
