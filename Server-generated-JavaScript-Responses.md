@@ -26,7 +26,7 @@ Larasset package is **only** compatible with **PHP >= 5.4** and **Laravel >= 4.1
 
   2. Then install Larasset package
 
-    Click [HERE](https://github.com/efficiently/larasset/blob/master/README.md#installation) to follow the installation instructions of this package.
+  Click [HERE](https://github.com/efficiently/larasset/blob/master/README.md#installation) to follow the installation instructions of this package.
 
   1. Configure your application database, for this tutorial we use SQLite
   
